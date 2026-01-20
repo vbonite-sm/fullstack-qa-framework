@@ -1,0 +1,83 @@
+# Environment
+environment=staging
+
+# URLs
+web.base.url=https://ctflearn.com
+api.base.url=https://reqres.in/api
+
+# Reqres API Key
+api.key=YOUR_API_KEY_HERE
+
+# Browser Settings
+browser=chrome
+headless=false
+
+# Timeouts (seconds)
+implicit.wait=20
+explicit.wait=30
+page.load.timeout=60
+
+# Test Credentials - CTFlearn
+test.user.email=YOUR_USERNAME
+test.user.password=YOUR_PASSWORD
+
+# Test Credentials - Reqres API
+api.test.email=eve.holt@reqres.in
+api.test.password=cityslicka
+api.register.password=pistol
+
+# API Test Data - Invalid Credentials
+api.invalid.email=invalid@user.com
+api.invalid.password=password123
+api.incomplete.email=sydney@fife
+
+# API Test Data - User Management
+api.test.user.id=2
+api.test.nonexistent.user.id=9999
+api.test.user.name=John Doe
+api.test.user.job=QA Engineer
+api.test.user.updated.name=Jane Updated
+api.test.user.updated.job=Senior QA Engineer
+api.test.user.patch.job=Lead QA Engineer
+
+# Screenshots
+screenshot.on.failure=true
+
+# Mobile Configuration
+appium.server.url=http://127.0.0.1:4723
+
+# Android Settings
+android.device.name=Pixel_4_API_30
+android.platform.version=11.0
+android.app.path=
+android.app.package=com.example.android.app
+android.app.activity=com.example.android.app.MainActivity
+
+# iOS Settings
+ios.device.name=iPhone 13
+ios.platform.version=15.0
+ios.app.path=
+ios.bundle.id=com.example.ios.app
+
+# Mobile Test Credentials
+mobile.test.username=YOUR_USERNAME
+mobile.test.password=YOUR_PASSWORD
+mobile.invalid.username=invaliduser
+mobile.invalid.password=wrongpassword
+
+# BrowserStack Configuration
+browserstack.enabled=true
+browserstack.username=YOUR_BROWSERSTACK_USERNAME
+browserstack.accesskey=YOUR_BROWSERSTACK_ACCESS_KEY
+browserstack.project=Fullstack QA Framework
+browserstack.build=Mobile Tests
+
+# BrowserStack Android
+browserstack.android.device=Google Pixel 6
+browserstack.android.version=12.0
+browserstack.android.app=YOUR_APP_URL
+
+# BrowserStack iOS
+browserstack.ios.device=iPhone 14
+browserstack.ios.version=16
+browserstack.ios.app=YOUR_APP_URL

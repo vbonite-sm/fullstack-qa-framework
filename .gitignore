@@ -1,0 +1,71 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.kotlin
+
+### IntelliJ IDEA ###
+.idea/
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+
+### Allure ###
+.allure/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Documentation (internal) ###
+docs/
+
+### Playwright MCP ###
+playwright-mcp/
+.playwright/
+playwright.config.*
+playwright-report/
+test-results/
+
+### Test Results & Reports ###
+allure-results/
+allure-report/
+surefire-reports/
+screenshots/
+*.log
+logs/
+
+### Config files with sensitive data ###
+config.properties
+config-*.properties
+!config.properties.example
+
+### Generated Files ###
+*.class
+*.jar
+*.war

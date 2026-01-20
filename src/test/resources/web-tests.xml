@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Web Test Suite" parallel="none">
+
+    <parameter name="browser" value="chrome"/>
+
+    <test name="CTFlearn Login Tests">
+        <classes>
+            <class name="com.qa.tests.web.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="CTFlearn Challenge Tests">
+        <classes>
+            <class name="com.qa.tests.web.ChallengeTest"/>
+        </classes>
+    </test>
+
+</suite>

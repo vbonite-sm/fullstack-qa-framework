@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Mobile Test Suite" verbose="1">
+
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="Android Tests">
+        <parameter name="platform" value="android"/>
+        <classes>
+            <class name="com.qa.tests.mobile.LoginTest"/>
+            <class name="com.qa.tests.mobile.PortfolioTest"/>
+            <class name="com.qa.tests.mobile.MobileE2ETest"/>
+        </classes>
+    </test>
+
+    <!--
+    <test name="iOS Tests">
+        <parameter name="platform" value="ios"/>
+        <classes>
+            <class name="com.qa.tests.mobile.LoginTest"/>
+            <class name="com.qa.tests.mobile.PortfolioTest"/>
+            <class name="com.qa.tests.mobile.MobileE2ETest"/>
+        </classes>
+    </test>
+    -->
+
+</suite>

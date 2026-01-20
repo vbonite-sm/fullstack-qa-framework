@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Full Regression Suite" verbose="1" parallel="tests" thread-count="3">
+
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <!-- Web UI Tests -->
+    <test name="Web UI Tests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.qa.tests.web.LoginTest"/>
+            <class name="com.qa.tests.web.ChallengeTest"/>
+        </classes>
+    </test>
+
+    <!-- API Tests -->
+    <test name="API Tests">
+        <classes>
+            <class name="com.qa.tests.api.LoginApiTest"/>
+            <class name="com.qa.tests.api.UserApiTest"/>
+        </classes>
+    </test>
+
+    <!-- Mobile Tests (commented out - requires Appium setup)
+    <test name="Mobile Tests">
+        <parameter name="platform" value="android"/>
+        <classes>
+            <class name="com.qa.tests.mobile.SampleMobileLoginTest"/>
+        </classes>
+    </test>
+    -->
+
+</suite>
